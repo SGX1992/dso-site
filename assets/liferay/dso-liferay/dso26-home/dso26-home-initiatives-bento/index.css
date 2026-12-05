@@ -1,0 +1,25 @@
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(220px,22vw,320px);gap:clamp(14px,1.4vw,24px)}
+.bcard{position:relative;border-radius:var(--r-2xl);overflow:hidden;background:var(--dark);color:#fff;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,1.8vw,30px)}
+.bcard.big{grid-column:span 2;grid-row:span 2}
+.bcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.bcard::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,14,41,0) 40%,rgba(13,42,92,.9) 100%)}
+.bcard:hover img{transform:scale(1.05)}
+.bcard h3{font-size:clamp(20px,1.6vw,28px);letter-spacing:-.03em;line-height:1.05;color:#fff}
+.bcard.big h3{font-size:clamp(30px,2.8vw,48px)}
+.bcard p{font-size:13.5px;color:rgba(255,255,255,.86);margin-top:8px;max-width:40ch;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s var(--ease),opacity .4s}
+.bcard.big p{max-height:none;opacity:1;font-size:15px}
+.bcard:hover p{max-height:80px;opacity:1}
+@media(max-width:900px){
+.bento{grid-template-columns:1fr 1fr;grid-auto-rows:220px}
+.bcard.big{grid-column:span 2}
+}
+@media(max-width:560px){
+.bento{grid-template-columns:1fr;grid-auto-rows:auto}
+.bcard{min-height:230px;aspect-ratio:16/10}
+.bcard.big{grid-column:span 1;grid-row:span 1;min-height:0;aspect-ratio:4/3}
+.bcard p{max-height:none;opacity:1}
+}
+/* shared rules, repeated so they keep their place in the cascade */
+:where(.dso) h1,:where(.dso) h2,:where(.dso) h3,.h2{text-wrap:balance}
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}

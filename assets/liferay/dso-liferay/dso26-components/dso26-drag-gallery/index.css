@@ -1,0 +1,42 @@
+.imagine{overflow:hidden}
+.gal{position:relative}
+.gal .track{display:flex;gap:clamp(14px,1.2vw,24px);width:max-content;padding-inline:var(--gutter);will-change:transform}
+.gal .track img{height:clamp(300px,56vh,640px);width:auto;border-radius:var(--r-2xl);object-fit:cover;flex:none}
+.gal .track img.sq{aspect-ratio:1/1}
+.gal .track img.wide{aspect-ratio:16/10}
+.gal .track img.portrait{aspect-ratio:3/4}
+.gal .track .col{display:flex;flex-direction:column;gap:clamp(14px,1.2vw,24px)}
+.gal .track .col img{height:calc((clamp(300px,56vh,640px) - clamp(14px,1.2vw,24px))/2);aspect-ratio:4/3}
+.gal .track.two{flex-direction:column}
+.gal .track.two img,.gal .track.two video{height:clamp(200px,38vh,440px);border-radius:var(--r-xl)}
+.gal .track.two img.std{aspect-ratio:4/3}
+@media(max-width:700px){
+.gal .track.two img,.gal .track.two video{height:clamp(150px,25vh,240px)}
+}
+.gal .ctrl{position:absolute;top:50%;transform:translateY(-50%);width:64px;height:64px;border-radius:50%;background:var(--neon);color:#fff;display:grid;place-items:center;z-index:3;box-shadow:var(--sh-float);transition:transform .5s var(--ease),background .3s}
+.gal .ctrl.prev{left:clamp(16px,2.5vw,48px)}
+.gal .ctrl.next{right:clamp(16px,2.5vw,48px);background:#fff;color:var(--neon)}
+.gal .ctrl svg{width:22px;height:22px}
+.gal .bar{margin:28px var(--gutter) 0;height:2px;background:rgba(28,47,91,.1);border-radius:2px;position:relative}
+.gal .bar i{position:absolute;inset:0;background:var(--neon);transform-origin:left;transform:scaleX(0)}
+@media(max-width:700px){
+.gal .ctrl{display:none}
+}
+.gal img{-webkit-user-drag:none;user-select:none}
+.gal .track video{height:clamp(300px,56vh,640px);width:auto;border-radius:var(--r-2xl);object-fit:cover;flex:none;background:var(--dark)}
+.gal .track video.sq{aspect-ratio:1/1}
+.gal .track video.wide{aspect-ratio:16/10}
+.gal .track video.portrait{aspect-ratio:3/4}
+.ic-f>div.wide{grid-column:1/-1}
+.ic-f .wide svg{height:132px}
+@media(max-width:620px){
+.ic-f .wide svg{height:84px}
+}
+.io-icf>div.wide{grid-column:1/-1}
+.io-icf .wide img,.io-icf .wide svg{height:120px}
+/* shared rules, repeated so they keep their place in the cascade */
+.blk{padding-block:clamp(64px,7vw,130px);position:relative}
+.blk.tight{padding-top:0}
+:where(.dso) h1,:where(.dso) h2,:where(.dso) h3,.h2{text-wrap:balance}
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}

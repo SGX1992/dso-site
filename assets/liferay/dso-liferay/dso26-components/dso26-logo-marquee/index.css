@@ -1,0 +1,21 @@
+.logos{padding:clamp(48px,5vw,80px) 0 0;overflow:hidden;position:relative}
+.logos::before,.logos::after{content:"";position:absolute;top:0;bottom:0;width:14vw;z-index:2;pointer-events:none;background:linear-gradient(90deg,var(--bg,var(--page)),transparent)}
+.logos::after{right:0;transform:scaleX(-1)}
+.logos .track{--g:clamp(48px,5.6vw,96px);display:flex;gap:var(--g);padding-right:var(--g);width:max-content;animation:marquee var(--t,40s) linear infinite;align-items:center}
+.logos .track+.track{margin-top:clamp(26px,2.6vw,40px)}
+.logos:hover .track{animation-play-state:paused}
+.logos .track img{height:30px;width:auto;flex:none;filter:brightness(0) saturate(100%) invert(16%) sepia(30%) saturate(1600%) hue-rotate(196deg) brightness(92%) contrast(95%);opacity:.5;transition:opacity .4s}
+.logos .track img.tall{height:40px}
+.logos .track span{flex:none;font-family:var(--head);font-weight:600;font-size:clamp(21px,1.75vw,27px);letter-spacing:-.03em;line-height:1;white-space:nowrap;color:var(--navy);opacity:.5;transition:opacity .4s}
+.logos .track img:hover,.logos .track span:hover{opacity:1}
+@media(max-width:700px){
+.logos .track img{height:24px}
+.logos .track img.tall{height:32px}
+}
+@media(prefers-reduced-motion:reduce){
+.logos .track{animation:none}
+}
+/* shared rules, repeated so they keep their place in the cascade */
+:where(.dso) h1,:where(.dso) h2,:where(.dso) h3{text-wrap:balance}
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}
