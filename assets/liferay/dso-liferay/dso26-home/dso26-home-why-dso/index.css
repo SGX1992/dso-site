@@ -1,0 +1,29 @@
+.why{padding:clamp(70px,9vw,150px) 0 clamp(30px,4vw,70px)}
+.wm{position:absolute;left:0;right:0;top:0;text-align:center;font-family:var(--head);font-weight:700;font-size:clamp(90px,17vw,300px);letter-spacing:-.05em;line-height:1;color:transparent;background:linear-gradient(180deg,rgba(28,47,91,.12),rgba(28,47,91,0));-webkit-background-clip:text;background-clip:text;pointer-events:none;user-select:none;white-space:nowrap}
+.why .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.4vw,24px);position:relative;z-index:1;margin-top:clamp(70px,8vw,150px)}
+.wcard{background:#fff;border-radius:var(--r-2xl);padding:clamp(26px,2.2vw,36px) clamp(22px,1.8vw,30px) clamp(30px,2.6vw,44px);box-shadow:0 6px 18px -8px rgba(28,47,91,.07),0 40px 100px -40px rgba(28,47,91,.22);min-height:300px;display:flex;flex-direction:column;gap:18px;transition:transform .6s var(--ease),box-shadow .6s;position:relative;overflow:hidden}
+.wcard::before{content:"";position:absolute;inset:0;background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%),rgba(0,111,255,.1),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+.wcard:hover::before{opacity:1}
+.wcard:hover{transform:translateY(-8px);box-shadow:0 10px 24px -10px rgba(28,47,91,.1),0 50px 110px -40px rgba(28,47,91,.3)}
+.wcard h3{font-size:clamp(24px,1.75vw,32px);line-height:1.08;letter-spacing:-.03em}
+.wcard p{color:var(--muted);font-size:clamp(15px,1.05vw,18px);line-height:1.5}
+.wcard .ic{width:46px;height:46px;border-radius:14px;background:#EEF4FF;display:grid;place-items:center;color:var(--neon)}
+.wcard .ic svg{width:22px;height:22px}
+.wcard .link{margin-top:auto}
+@media(max-width:1100px){
+.why .grid4{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+.why .grid4{grid-template-columns:1fr;margin-top:clamp(50px,14vw,90px)}
+.wcard{min-height:0;gap:12px;padding:22px 20px 24px}
+.wcard h3 br{display:none}
+.why{padding-top:40px}
+}
+.bg-white .wcard{background:var(--page);box-shadow:none}
+/* shared rules, repeated so they keep their place in the cascade */
+:where(.dso) h1,:where(.dso) h2,:where(.dso) h3{text-wrap:balance}
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}
+.dso .lr-arr::after{content:"";display:inline-block;width:1em;height:1em;margin-left:.5em;vertical-align:-.14em;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 8h10M9 4l4 4-4 4' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 8h10M9 4l4 4-4 4' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}

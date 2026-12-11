@@ -1,0 +1,54 @@
+.dio-n{font-family:'IBM Plex Sans',var(--body)}
+.mapstory{position:relative;background:#162342;color:#fff}
+.ms-stage{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden}
+.ms-canvas{position:absolute;left:calc(50% + 2.5vw + clamp(0px,(177.78vh - 100vw)*.28,220px));top:50%;width:max(100vw,177.78vh);height:max(56.25vw,100vh);transform:translate(-50%,-50%);container-type:inline-size}
+.ms-maps,.ms-map,.ms-pic,.ms-labels,.ms-set{position:absolute;inset:0;margin:0}
+.ms-map{opacity:0}
+.ms-map.on{opacity:1}
+.ms-pic{transform-origin:var(--zo,50% 50%);will-change:transform}
+.ms-pic>img:first-child{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ms-out{position:absolute}
+.ms-set{opacity:0}
+.ms-set.on{opacity:1}
+.ms-tag{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;white-space:nowrap;padding:.62em 1.25em;border-radius:999px;
+  background:#fff;color:#1c2f5b;font:700 clamp(10px,.84cqw,16px)/1.22 var(--body);box-shadow:.9em 1.1em 3.6em rgba(4,10,30,.42)}
+.ms-tag b{font-weight:700}
+.ms-tag small{font-size:1em;font-weight:400}
+.ms-tag.ms-glass{color:#fff;background:rgba(150,205,212,.27);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(20px) brightness(.74) saturate(1.15);backdrop-filter:blur(20px) brightness(.74) saturate(1.15);text-shadow:0 1px 6px rgba(2,24,44,.55)}
+.ms-tag.ms-blue{color:#fff;background:#006eff}
+.ms-clouds{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.ms-clouds i{position:absolute;left:0;top:-8%;height:116%;width:270cqw;opacity:.55;will-change:transform;background:url(../img/clouds-1.webp) 0 0/135cqw 67.5cqw repeat;animation:msdrift1 170s linear -40s infinite}
+.ms-clouds i+i{top:-22%;height:140%;width:354cqw;opacity:.42;background-image:url(../img/clouds-2.webp);background-size:177cqw 88.5cqw;animation:msdrift2 260s linear -90s infinite}
+.ms-fader{position:absolute;inset:0;pointer-events:none;background:
+  linear-gradient(90deg,#162342 0,rgba(22,35,66,.97) 10%,rgba(22,35,66,.9) 28%,rgba(22,35,66,.62) 42%,rgba(22,35,66,0) 60%),
+  linear-gradient(0deg,rgba(22,35,66,.72) 0,rgba(22,35,66,0) 26%)}
+.ms-steps{position:absolute;inset:0;display:grid;align-items:center;pointer-events:none}
+.ms-steps .wrap{display:grid;width:100%}
+.ms-step{grid-area:1/1;align-self:center;max-width:min(470px,38vw);opacity:0;visibility:hidden}
+.ms-step.on{opacity:1;visibility:visible}
+.mapstory .eyebrow{color:rgba(255,255,255,.7)}
+.mapstory .h2,.mapstory .h3{color:#fff;margin:0 0 .5em}
+.mapstory .h3{font:700 clamp(22px,2.3vw,36px)/1.14 var(--head);letter-spacing:-.04em}
+.ms-step p,.ms-flat p{font-size:clamp(14.5px,1.02vw,17px);line-height:1.5;color:rgba(255,255,255,.86);margin:0 0 .9em}
+.ms-stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:22px clamp(18px,2.2vw,38px);margin-top:26px}
+.ms-stats b{display:block;font:700 clamp(25px,2.7vw,48px)/1 var(--head);letter-spacing:-.04em;white-space:nowrap}
+.ms-stats b small{font:500 .5em/1 var(--head);margin-left:.25em;letter-spacing:0}
+.ms-stats span{display:block;margin-top:8px;max-width:15ch;font:400 11px/1.35 var(--body);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.78)}
+.ms-step p.ms-note,.ms-flat p.ms-note{margin:22px 0 0;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.ms-prog{position:absolute;right:clamp(14px,2.4vw,36px);top:50%;transform:translateY(-50%);display:grid;gap:8px}
+.ms-prog i{display:block;width:3px;height:30px;border-radius:2px;background:rgba(255,255,255,.3);transition:background .4s}
+.ms-prog i.on{background:#fff}
+.ms-over{pointer-events:none}
+.ms-tag.ms-l{display:none}
+@media (max-aspect-ratio:16/10){
+.ms-tag.ms-m{display:none}
+}
+.ms-flat{display:none}
+.mapstory.ms-static .ms-stage{display:none}
+.mapstory.ms-static .ms-flat{display:block}
+.ms-flat article{padding-bottom:clamp(40px,7vw,72px)}
+.ms-flat figure{margin:0 0 clamp(24px,5vw,40px);aspect-ratio:16/9;overflow:hidden}
+.ms-flat figure img{width:100%;height:100%;object-fit:cover}
+@media (prefers-reduced-motion:reduce){
+.ms-clouds i{animation:none}
+}

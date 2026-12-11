@@ -1,0 +1,28 @@
+.statement{padding:clamp(90px,10vw,170px) 0 clamp(40px,5vw,80px)}
+.statement p{font-family:var(--head);font-weight:600;letter-spacing:-.035em;line-height:1.08;font-size:clamp(30px,4.4vw,76px);max-width:22ch;color:var(--navy)}
+.statement p .w{opacity:.14}
+.statement p .w.hl{color:var(--neon)}
+.statement .tag{margin-bottom:28px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);column-gap:clamp(24px,4vw,72px);margin-top:clamp(40px,4.4vw,72px)}
+.stat{padding:0;display:flex;flex-direction:column;gap:10px}
+.stat b{font-family:var(--head);font-weight:700;font-size:clamp(44px,4.6vw,84px);letter-spacing:-.05em;line-height:.95;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat b small{font-size:.42em;letter-spacing:-.02em;margin-left:.1em;color:var(--neon)}
+.stat>span{color:var(--muted);font-size:15px;max-width:26ch}
+.stat .mono{color:#A0A5B2}
+@media(max-width:700px){
+.stats{grid-template-columns:1fr;row-gap:30px}
+}
+@media(prefers-reduced-motion:reduce){
+.statement p .w{opacity:1}
+}
+.stats{grid-template-columns:repeat(var(--n,3),1fr)}
+@media(max-width:700px){
+.stats{grid-template-columns:1fr}
+}
+.stats[style*="--n:4"] .stat b{font-size:clamp(38px,3.7vw,68px)}
+.statement.sm p{font-size:clamp(26px,3.3vw,56px);max-width:27ch;line-height:1.1}
+.sg-demo>.statement{padding-block:48px}
+/* shared rules, repeated so they keep their place in the cascade */
+:where(.dso) h1,:where(.dso) h2,:where(.dso) h3{text-wrap:balance}
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}

@@ -1,0 +1,81 @@
+.btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff;backdrop-filter:blur(8px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-lg{height:60px;padding:0 36px;font-size:15px}
+.hero-chips{display:flex;flex-direction:column;gap:10px;align-items:flex-end;pointer-events:auto}
+.chip-g{display:flex;align-items:center;gap:14px;padding:12px 18px 12px 14px;border-radius:var(--r-lg);background:rgba(10,14,41,.4);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(24px) saturate(1.2);-webkit-backdrop-filter:blur(24px) saturate(1.2);min-width:230px;transform:translateX(30px);opacity:0}
+.chip-g div{display:flex;flex-direction:column;gap:5px;min-width:0}
+.chip-g b{font-family:var(--head);font-weight:700;font-size:26px;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.chip-g div>span{font-size:12px;color:rgba(255,255,255,.75);line-height:1.3}
+.chip-g i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px rgba(0,255,212,.18)}
+@media(max-width:900px){
+.hero-chips{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+.chip-g{opacity:1;transform:none}
+}
+.phero{padding:12px;position:relative;z-index:3}
+.phero-inner{position:relative;min-height:clamp(560px,84svh,900px);border-radius:28px;overflow:hidden;background:var(--dark);isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
+.phero .media{position:absolute;inset:-8% 0;z-index:-2;will-change:transform}
+.phero .media img,.phero .media video{width:100%;height:100%;object-fit:cover;transform-origin:50% 40%;filter:saturate(1.12) contrast(1.03)}
+.phero .media::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(ellipse 84% 130% at 0% 96%,rgba(10,14,41,.9) 0%,rgba(10,14,41,.76) 22%,rgba(10,14,41,.52) 42%,rgba(10,14,41,.26) 60%,rgba(10,14,41,.09) 76%,rgba(10,14,41,0) 90%),
+  linear-gradient(0deg,rgba(10,14,41,.6) 0%,rgba(10,14,41,.2) 14%,rgba(10,14,41,0) 26%),
+  radial-gradient(ellipse 36% 40% at 0% 0%,rgba(10,14,41,.72) 0%,rgba(10,14,41,.5) 30%,rgba(10,14,41,.24) 60%,rgba(10,14,41,0) 100%)}
+.phero-copy p{text-shadow:0 1px 18px rgba(10,14,41,.5)}
+@media(max-width:900px){
+.phero .media::after{background:
+  linear-gradient(0deg,rgba(10,14,41,.9) 0%,rgba(10,14,41,.74) 26%,rgba(10,14,41,.42) 50%,rgba(10,14,41,.12) 70%,rgba(10,14,41,0) 84%),
+  linear-gradient(180deg,rgba(10,14,41,.62) 0%,rgba(10,14,41,.3) 10%,rgba(10,14,41,0) 22%)}
+}
+.phero-copy{position:relative;padding:150px clamp(24px,4vw,72px) clamp(34px,4vw,60px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:40px;align-items:end}
+.phero h1{color:#fff;max-width:15ch;margin-top:22px;font-size:clamp(42px,5.6vw,100px);line-height:.96}
+.phero .tx>p{margin-top:22px;max-width:54ch;color:rgba(255,255,255,.86);font-size:clamp(16px,1.2vw,20px);line-height:1.55}
+.phero .cta{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.phero .eyebrow{color:rgba(255,255,255,.8)}
+.phero .chip-g{min-width:220px;max-width:320px}
+.phero .chip-g div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.phero .chip-g b{font-size:clamp(20px,1.7vw,26px);line-height:1.05}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.crumbs a{transition:color .25s}
+.crumbs a:hover{color:#fff}
+.crumbs span{opacity:.45}
+.ptabs{position:relative;display:flex;gap:6px;margin:0 clamp(24px,4vw,72px);padding:18px 0 24px;border-top:1px solid rgba(255,255,255,.16);overflow-x:auto;scrollbar-width:none}
+.ptabs::-webkit-scrollbar{display:none}
+.ptabs a{flex:none;height:40px;display:inline-flex;align-items:center;padding:0 16px;border-radius:var(--r-full);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);font-size:13px;font-weight:600;white-space:nowrap;transition:background .3s,color .3s,border-color .3s}
+.ptabs a:hover{background:rgba(255,255,255,.24)}
+.ptabs a.on{background:#fff;color:var(--navy);border-color:#fff}
+.phero.scrub{padding:0;height:calc(var(--len,3.2)*100svh);--p:0}
+.phero.scrub .scrub-stick{position:sticky;top:0;height:100svh;padding:12px}
+.phero.scrub .phero-inner{height:100%;min-height:0}
+.phero.scrub .media{inset:0}
+.phero.scrub .media video{transform:none}
+.phero.scrub .media::after{opacity:calc(1 - var(--clear,0)*.72)}
+.phero.scrub .phero-copy{grid-template-columns:minmax(0,1fr);padding-bottom:clamp(96px,11vh,130px);opacity:calc(1 - var(--clear,0));translate:0 calc(var(--clear,0)*-18px)}
+.phero.scrub .phero-copy .tx{max-width:900px}
+@media(max-width:900px){
+.phero.scrub .scrub-stick{padding:8px}
+.phero.scrub .phero-copy{padding-bottom:84px}
+}
+@media(prefers-reduced-motion:reduce){
+.phero.scrub{height:auto}
+.phero.scrub .scrub-stick{position:relative}
+}
+@media(max-width:900px){
+.phero{padding:8px}
+.phero-inner{border-radius:20px;min-height:clamp(520px,80svh,760px)}
+.phero-copy{grid-template-columns:1fr;padding-top:120px}
+.ptabs{margin:0 16px;padding:14px 0 16px}
+.crumbs{font-size:10px}
+}
+.sg-demo .phero-inner{min-height:520px}
+.has-edit-mode-menu .dso .chip-g,.dso-static .dso .chip-g{opacity:1!important;transform:none!important;filter:none!important}
+/* shared rules, repeated so they keep their place in the cascade */
+footer .btn-white{height:56px;padding:0 32px;font-size:15px}
+footer .btn-white img{width:22px;height:22px}
+[data-dark] em{color:#9CC7FF}
+:where(.dso) h1,:where(.dso) h2,:where(.dso) h3,.h1{text-wrap:balance}
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}
+.dso .lr-arr::after{content:"";display:inline-block;width:1em;height:1em;margin-left:.5em;vertical-align:-.14em;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 8h10M9 4l4 4-4 4' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 8h10M9 4l4 4-4 4' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}

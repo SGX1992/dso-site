@@ -1,0 +1,21 @@
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:#15254a}
+.bg-white .dl{background:var(--page);box-shadow:none}
+.dls{display:grid;gap:12px}
+.dl{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;background:#fff;border-radius:var(--r-xl);padding:16px 20px;box-shadow:var(--sh-card);transition:transform .5s var(--ease),box-shadow .5s}
+.dl:hover{transform:translateX(6px);box-shadow:var(--sh-float)}
+.dl h3{font-family:var(--body);font-weight:600;font-size:17px;letter-spacing:-.01em;line-height:1.3;color:var(--ink)}
+.dl div>span{font-size:13px;color:var(--muted)}
+@media(max-width:560px){
+.dl{grid-template-columns:auto 1fr}
+}
+/* shared rules, repeated so they keep their place in the cascade */
+.btn-white{background:#fff;color:var(--navy);box-shadow:var(--sh-card)}
+.btn-white:hover{background:#EEF4FF}
+footer .btn-white{height:56px;padding:0 32px;font-size:15px}
+footer .btn-white img{width:22px;height:22px}
+.blk{padding-block:clamp(64px,7vw,130px);position:relative}
+.blk.tight{padding-top:0}
+:where(.dso) h1,:where(.dso) h2,:where(.dso) h3,.h2{text-wrap:balance}
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}
