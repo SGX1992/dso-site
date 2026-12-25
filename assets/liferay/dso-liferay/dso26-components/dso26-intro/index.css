@@ -1,0 +1,15 @@
+.ticks{display:grid;gap:10px}
+.ticks li{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:#2B2F3A;line-height:1.45}
+.ticks li::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:#EAF2FF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23006FFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/10px no-repeat;margin-top:2px}
+.igrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,120px);align-items:start}
+.igrid .l{display:flex;flex-direction:column;gap:18px}
+.igrid .r{display:flex;flex-direction:column;gap:18px;font-size:clamp(16px,1.15vw,20px);color:#2B2F3A;padding-top:clamp(0px,2.2vw,36px)}
+.igrid .r p{max-width:60ch}
+@media(max-width:900px){
+.igrid{grid-template-columns:1fr}
+.igrid .r{padding-top:0}
+}
+/* shared rules, repeated so they keep their place in the cascade */
+:where(.dso) h1,:where(.dso) h2,:where(.dso) h3,.h2{text-wrap:balance}
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}

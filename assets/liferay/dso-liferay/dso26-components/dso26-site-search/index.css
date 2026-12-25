@@ -1,0 +1,15 @@
+.q{display:flex;align-items:center;gap:12px;height:60px;border-radius:var(--r-full);background:#F3F5F8;padding:0 22px;border:2px solid transparent;transition:border-color .3s,background .3s}
+.q:focus-within{border-color:var(--neon);background:#fff}
+.q svg{width:20px;height:20px;color:var(--muted);flex:none}
+.q input{flex:1;font-size:16px;height:100%;outline:0;min-width:0}
+.srch{max-width:920px}
+.srch .q{height:72px;background:#fff;box-shadow:var(--sh-float);padding:0 28px}
+.srch .q input{font-size:clamp(17px,1.4vw,22px)}
+.hints{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:18px 0 30px}
+.hints .mono{color:#8A90A0;margin-right:6px}
+.hints button{height:34px;padding:0 14px;border-radius:var(--r-full);background:#fff;box-shadow:var(--sh-card);font-size:13px;font-weight:500;color:var(--navy)}
+.hints button:hover{background:#EEF4FF}
+.results>.mono{display:block;margin-bottom:8px;color:#8A90A0}
+/* shared rules, repeated so they keep their place in the cascade */
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}
