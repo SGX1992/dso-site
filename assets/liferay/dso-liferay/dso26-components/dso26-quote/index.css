@@ -1,0 +1,10 @@
+.quote figure{max-width:1100px;margin-inline:auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:26px}
+.quote .mark{font-family:var(--head);font-weight:700;font-size:140px;line-height:.62;height:54px;color:var(--neon)}
+.quote blockquote{font-family:var(--head);font-weight:600;font-size:clamp(26px,3.2vw,52px);letter-spacing:-.035em;line-height:1.1;color:var(--navy)}
+.quote figcaption{display:flex;align-items:center;gap:14px;text-align:left}
+.quote figcaption img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.quote figcaption b{display:block;font-weight:600}
+.quote figcaption span{font-size:14px;color:var(--muted)}
+/* shared rules, repeated so they keep their place in the cascade */
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}

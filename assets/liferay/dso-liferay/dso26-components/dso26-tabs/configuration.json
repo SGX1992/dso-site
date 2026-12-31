@@ -1,0 +1,38 @@
+{
+  "fieldSets": [
+    {
+      "label": "Layout",
+      "fields": [
+        {
+          "name": "background",
+          "label": "Background",
+          "type": "select",
+          "dataType": "string",
+          "typeOptions": {
+            "validValues": [
+              {
+                "value": "none",
+                "label": "Page colour"
+              },
+              {
+                "value": "white",
+                "label": "White"
+              },
+              {
+                "value": "sand",
+                "label": "Sand"
+              }
+            ]
+          },
+          "defaultValue": "none"
+        },
+        {
+          "name": "tight",
+          "label": "No space above",
+          "type": "checkbox",
+          "defaultValue": false
+        }
+      ]
+    }
+  ]
+}

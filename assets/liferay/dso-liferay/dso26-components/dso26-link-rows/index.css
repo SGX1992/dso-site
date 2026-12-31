@@ -1,0 +1,21 @@
+.lrow .arr{width:44px;height:44px;border-radius:50%;border:1px solid rgba(28,47,91,.18);display:grid;place-items:center;transition:background .3s,border-color .3s,color .3s,transform .5s var(--ease)}
+.lrow .arr svg{width:18px;height:18px}
+.lrow:hover .arr{background:var(--neon);border-color:var(--neon);color:#fff;transform:rotate(-45deg)}
+.lrows{border-top:1px solid rgba(28,47,91,.14)}
+.lrow{display:grid;grid-template-columns:minmax(56px,auto) 1fr auto;gap:18px;align-items:center;padding:clamp(16px,1.6vw,24px) 0;border-bottom:1px solid rgba(28,47,91,.14)}
+.lrow .no{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:#A0A5B2;text-transform:uppercase}
+.lrow.plain{grid-template-columns:1fr auto}
+.lrow h3{font-size:clamp(20px,1.7vw,28px);letter-spacing:-.035em;line-height:1.1;transition:transform .5s var(--ease),color .3s}
+.lrow p{font-size:14.5px;color:var(--muted);margin-top:5px;max-width:70ch}
+.lrow:hover h3{color:var(--neon);transform:translateX(8px)}
+@media(max-width:600px){
+.lrow{grid-template-columns:1fr auto}
+.lrow .no{display:none}
+.lrow:hover h3{transform:none}
+}
+.bk-list.no li::before{background:#ECECEC var(--ic-cross) center/15px no-repeat}
+.io-dv .no{position:absolute;left:20px;top:16px;font-size:12px;letter-spacing:.14em;opacity:.6}
+.io-do .no b::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E5252A' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M5 5l14 14M19 5L5 19'/%3E%3C/svg%3E")}
+/* shared rules, repeated so they keep their place in the cascade */
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}

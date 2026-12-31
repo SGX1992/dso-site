@@ -1,0 +1,5 @@
+.empty{color:var(--muted);padding:26px 0;font-size:16px}
+.erows{display:flex;flex-direction:column;gap:12px}
+/* shared rules, repeated so they keep their place in the cascade */
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}

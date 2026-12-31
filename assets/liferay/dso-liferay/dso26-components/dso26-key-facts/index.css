@@ -1,0 +1,14 @@
+.spec{display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:clamp(26px,2.8vw,44px) clamp(20px,2.4vw,40px)}
+.spec>div{display:flex;flex-direction:column;gap:8px}
+.spec dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8A90A0}
+.spec dd{font-family:var(--head);font-weight:700;font-size:clamp(26px,2.4vw,42px);letter-spacing:-.04em;line-height:1.02;color:var(--navy)}
+.spec small{color:var(--muted);font-size:13.5px}
+@media(max-width:900px){
+.spec{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+.spec{grid-template-columns:1fr}
+}
+/* shared rules, repeated so they keep their place in the cascade */
+:where(.dso) img[src*="assets/img/"]:not([src*="/doc-"]),:where(.dso) video{filter:var(--grade)}
+:where(.dso){background:var(--bg)}

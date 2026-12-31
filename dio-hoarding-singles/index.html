@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>DSO hoarding · single options</title><style>*{box-sizing:border-box}html,body{margin:0;height:100%;background:#050d24;color:#fff;font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;overflow:hidden}
+.deck{position:fixed;inset:0}.slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:4vh 5vw;opacity:0;transform:translateX(40px);transition:opacity .6s ease,transform .6s ease;pointer-events:none}
+.slide.active{opacity:1;transform:none;pointer-events:auto}.slide.past{transform:translateX(-40px)}
+.eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#6fa8ff;margin:0 0 14px}
+h1{font-size:clamp(34px,5vw,64px);font-weight:600;line-height:1.05;margin:0 0 18px}
+h1 em{font-style:normal;color:#4d8dff}
+.lede{font-size:clamp(16px,1.6vw,20px);color:#a9bde6;max-width:60ch;line-height:1.5;margin:0}
+.frame{width:100%;max-height:70vh;display:flex;align-items:center;justify-content:center}
+.frame img{width:100%;max-height:70vh;object-fit:contain;display:block;box-shadow:0 20px 60px rgba(0,0,0,.45);border-radius:4px}
+.cap{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;font-size:15px;color:#a9bde6}
+.cap b{color:#fff;font-weight:600;font-size:20px}
+.cover-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:28px}
+.cover-grid img{width:100%;display:block;border-radius:3px}
+.nav{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);display:flex;gap:14px;align-items:center;font-size:14px;color:#a9bde6;z-index:5}
+.nav button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:999px;padding:8px 16px;cursor:pointer;font-size:14px}
+.nav button:hover{background:rgba(255,255,255,.16)}
+.bar{position:fixed;top:0;left:0;height:3px;background:#4d8dff;transition:width .5s ease;z-index:5}
+.hint{position:fixed;top:14px;right:18px;font-size:12px;color:#6d7fa6;z-index:5}
+@media (max-width:700px){.cover-grid{grid-template-columns:1fr}}</style></head><body>
+<div class="bar"></div><div class="hint">← → to move</div>
+<main class="deck"><section class="slide" data-title="Cover"><p class="eyebrow">Dubai Silicon Oasis · District IO</p>
+<h1>A new frontier,<br><em>built together.</em></h1>
+<p class="lede">Ten hoarding options for the DSO site, each shown on the street. Use the arrow keys to move through them.</p>
+<div class="cover-grid"><img src="img/opt-8.jpg" alt="Option 8"><img src="img/opt-4.jpg" alt="Option 4"><img src="img/opt-17.jpg" alt="Option 17"><img src="img/opt-33.jpg" alt="Option 33"><img src="img/opt-5.jpg" alt="Option 5"><img src="img/opt-11.jpg" alt="Option 11"></div></section><section class="slide" data-title="Option 1"><p class="eyebrow">Option 1 of 10</p>
+<div class="frame"><img src="img/opt-8.jpg" alt="Option 8"></div>
+<div class="cap"><span><b>Option 1</b></span><span>Single · street view</span></div></section><section class="slide" data-title="Option 2"><p class="eyebrow">Option 2 of 10</p>
+<div class="frame"><img src="img/opt-4.jpg" alt="Option 4"></div>
+<div class="cap"><span><b>Option 2</b></span><span>Single · street view</span></div></section><section class="slide" data-title="Option 3"><p class="eyebrow">Option 3 of 10</p>
+<div class="frame"><img src="img/opt-17.jpg" alt="Option 17"></div>
+<div class="cap"><span><b>Option 3</b></span><span>Single · street view</span></div></section><section class="slide" data-title="Option 4"><p class="eyebrow">Option 4 of 10</p>
+<div class="frame"><img src="img/opt-33.jpg" alt="Option 33"></div>
+<div class="cap"><span><b>Option 4</b></span><span>Single · street view</span></div></section><section class="slide" data-title="Option 5"><p class="eyebrow">Option 5 of 10</p>
+<div class="frame"><img src="img/opt-5.jpg" alt="Option 5"></div>
+<div class="cap"><span><b>Option 5</b></span><span>Single · street view</span></div></section><section class="slide" data-title="Option 6"><p class="eyebrow">Option 6 of 10</p>
+<div class="frame"><img src="img/opt-11.jpg" alt="Option 11"></div>
+<div class="cap"><span><b>Option 6</b></span><span>Single · street view</span></div></section><section class="slide" data-title="Option 7"><p class="eyebrow">Option 7 of 10</p>
+<div class="frame"><img src="img/opt-3.jpg" alt="Option 3"></div>
+<div class="cap"><span><b>Option 7</b></span><span>Single · street view</span></div></section><section class="slide" data-title="Option 8"><p class="eyebrow">Option 8 of 10</p>
+<div class="frame"><img src="img/opt-2.jpg" alt="Option 2"></div>
+<div class="cap"><span><b>Option 8</b></span><span>Single · street view</span></div></section><section class="slide" data-title="Option 9"><p class="eyebrow">Option 9 of 10</p>
+<div class="frame"><img src="img/opt-32.jpg" alt="Option 32"></div>
+<div class="cap"><span><b>Option 9</b></span><span>Single · street view</span></div></section><section class="slide" data-title="Option 10"><p class="eyebrow">Option 10 of 10</p>
+<div class="frame"><img src="img/opt-1.jpg" alt="Option 1"></div>
+<div class="cap"><span><b>Option 10</b></span><span>Single · street view</span></div></section></main>
+<div class="nav"><button id="prev">Back</button><span id="pos"></span><button id="next">Next</button></div>
+<script>const S=[...document.querySelectorAll('.slide')];let i=0;
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>{s.classList.toggle('active',k===i);s.classList.toggle('past',k<i)});
+document.querySelector('.bar').style.width=((i+1)/S.length*100)+'%';document.getElementById('pos').textContent=(i+1)+' / '+S.length;history.replaceState(null,'','#'+(i+1));}
+document.getElementById('prev').onclick=()=>show(i-1);document.getElementById('next').onclick=()=>show(i+1);
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown'].includes(e.key)){e.preventDefault();show(i+1)}if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();show(i-1)}});
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX);addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)show(i+(d<0?1:-1));x0=null});
+const h=parseInt(location.hash.slice(1),10);show(isNaN(h)?0:h-1);</script></body></html>
